@@ -1,16 +1,8 @@
 {
- "atualizado": "2026-11-25T18:25:00-03:00",
+ "atualizado": "2026-12-01T21:25:00-03:00",
  "pendencias": [
   {
    "id": "p1",
-   "area": "Conteúdo",
-   "item": "Corrigir o perfil do Chrome no YouTube Studio para retomar Shorts e playlists",
-   "quem": "Laila",
-   "prazo": "2026-11-19",
-   "link": "https://studio.youtube.com"
-  },
-  {
-   "id": "p2",
    "area": "Sistema",
    "item": "Publicar o Apps Script da pesquisa de satisfação e enviar a URL /exec",
    "quem": "Laila",
@@ -18,7 +10,7 @@
    "link": "https://script.google.com"
   },
   {
-   "id": "p3",
+   "id": "p2",
    "area": "Sistema",
    "item": "Mudar o local de downloads do Chrome para o Drive (Luah Produção)",
    "quem": "Laila",
@@ -26,15 +18,7 @@
    "link": ""
   },
   {
-   "id": "p4",
-   "area": "Conteúdo",
-   "item": "Fixar 3 vídeos no TikTok @lailaluah pelo app: \"Quem tenta vender pra todo mundo…\", \"Conselho tóxico…\" e \"Vender não é apenas…\"",
-   "quem": "Laila",
-   "prazo": "2026-11-20",
-   "link": "https://www.tiktok.com/@lailaluah"
-  },
-  {
-   "id": "p5",
+   "id": "p3",
    "area": "Sistema",
    "item": "Deixar o computador ligado e o app do Claude aberto das 06:47 às 23:30 (rotinas do dia)",
    "quem": "Laila",
@@ -42,7 +26,7 @@
    "link": ""
   },
   {
-   "id": "p6",
+   "id": "p4",
    "area": "Comercial",
    "item": "Ouvir a faixa de teste do Bruno (pasta Bruno Luah › Spotify) e decidir se reativa a DistroKid",
    "quem": "Laila + Bruno",
@@ -50,7 +34,7 @@
    "link": "https://distrokid.com"
   },
   {
-   "id": "p7",
+   "id": "p5",
    "area": "Sistema",
    "item": "Aceitar os termos do Pixel no Gerenciador de Eventos da Meta (para medir vendas do LUAH Essencial)",
    "quem": "Laila",
@@ -58,91 +42,111 @@
    "link": "https://business.facebook.com/events_manager2"
   },
   {
-   "id": "p8",
-   "area": "Comercial",
-   "item": "Kiwify: cupom de 100% para compra-teste e subir capa, bônus e texto de entrega do LUAH Essencial",
-   "quem": "Laila",
-   "prazo": "2026-11-22",
-   "link": "https://dashboard.kiwify.com.br"
-  },
-  {
-   "id": "p9",
-   "area": "Conteúdo",
-   "item": "Gravar 10 vídeos curtos falando (30 s cada) com as pautas do radar: série \"Marketing vai além de só um post\"",
-   "quem": "Laila",
-   "prazo": "2026-11-23",
-   "link": ""
-  },
-  {
-   "id": "p10",
-   "area": "Sistema",
-   "item": "Reconectar o WhatsApp Web no computador (pediu QR code) e deixar aberto no Chrome que o Claude usa",
-   "quem": "Laila",
-   "prazo": "2026-11-25",
-   "link": "https://web.whatsapp.com"
-  },
-  {
-   "id": "p11",
+   "id": "p6",
    "area": "Conteúdo",
    "item": "Agendar vídeos da semana (Padrão V3)",
    "quem": "Claude",
    "prazo": "2026-11-25",
    "link": ""
+  },
+  {
+   "id": "p7",
+   "area": "Sistema",
+   "item": "Reconectar o WhatsApp Web no computador (pediu QR code) e deixar aberto no Chrome que o Claude usa",
+   "quem": "Laila",
+   "prazo": "2026-12-01",
+   "link": "https://web.whatsapp.com"
+  },
+  {
+   "id": "p8",
+   "area": "Sistema",
+   "item": "Reconectar o Metricool no Claude (acesso negado à marca Luah) para conferir os posts agendados",
+   "quem": "Laila",
+   "prazo": "2026-12-01",
+   "link": "https://app.metricool.com"
   }
  ],
  "plano": [],
  "rotinas": [
   {
    "id": "r1",
+   "quando": "06:41 · 11:41 · 16:41",
+   "freq": "Todo dia",
+   "frente": "Laila Luah",
+   "rotina": "@lailaluah: agenda 15 posts/dia no TikTok a partir da FILA"
+  },
+  {
+   "id": "r2",
    "quando": "07:37",
    "freq": "Todo dia",
    "frente": "Luah Produção",
    "rotina": "WhatsApp: leads, agenda de eventos fechados e pendências"
   },
   {
-   "id": "r2",
+   "id": "r3",
    "quando": "07:43",
    "freq": "Todo dia",
    "frente": "Bruno Luah",
    "rotina": "Tendências do dia para os vídeos do Bruno (só sugere)"
   },
   {
-   "id": "r3",
+   "id": "r4",
+   "quando": "09:13",
+   "freq": "Todo dia",
+   "frente": "Pessoal",
+   "rotina": "Produz conteúdo para @odaara2 (TikTok) e @laaivitoria (Instagram)"
+  },
+  {
+   "id": "r5",
    "quando": "10:51 · 19:51",
    "freq": "Até completar 500",
    "frente": "Pessoal",
    "rotina": "@laaivitoria: deixa de seguir quem não segue de volta"
   },
   {
-   "id": "r4",
+   "id": "r6",
+   "quando": "12:03 · 19:03",
+   "freq": "Todo dia",
+   "frente": "Pessoal",
+   "rotina": "@laaivitoria: publica o Reel da fila"
+  },
+  {
+   "id": "r7",
+   "quando": "13:13",
+   "freq": "Todo dia",
+   "frente": "Laila Luah",
+   "rotina": "@lailaluah: produz conteúdos para a FILA"
+  },
+  {
+   "id": "r8",
    "quando": "14:41",
    "freq": "Todo dia",
    "frente": "Bruno Luah",
    "rotina": "Agenda 15 vídeos no TikTok e Shorts do dia seguinte e edita brutos"
   },
   {
-   "id": "r5",
+   "id": "r9",
+   "quando": "16:23",
+   "freq": "Todo dia",
+   "frente": "Pessoal",
+   "rotina": "@odaara2: agenda no TikTok os 5 posts do dia seguinte"
+  },
+  {
+   "id": "r10",
    "quando": "23:37",
    "freq": "Todo dia",
    "frente": "Central",
    "rotina": "Atualiza esta central: posts, seguidores e rotinas"
   },
   {
-   "id": "r6",
+   "id": "r11",
    "quando": "De hora em hora (:53), 07–23h",
    "freq": "Todo dia",
    "frente": "Sistema",
    "rotina": "Relança rotinas paradas por limite de uso"
   },
   {
-   "id": "r7",
-   "quando": "Seg · 16:23",
-   "freq": "Semanal",
-   "frente": "Pessoal",
-   "rotina": "Revisão da marca pessoal @laaivitoria"
-  },
-  {
-   "id": "r8",
+   "id": "r12",
    "quando": "Dia 1 · 09:23",
    "freq": "Mensal",
    "frente": "Bruno Luah",
@@ -252,8 +256,8 @@
    "id": "m1",
    "perfil": "@lailaluah",
    "rede": "TikTok",
-   "seguidores": 75,
-   "medido_em": "2026-11-25",
+   "seguidores": 76,
+   "medido_em": "2026-12-01",
    "meta": 1000,
    "prazo": "2026-11-22"
   },
@@ -261,8 +265,8 @@
    "id": "m2",
    "perfil": "@lailaluah",
    "rede": "Instagram",
-   "seguidores": 241,
-   "medido_em": "2026-11-25",
+   "seguidores": 247,
+   "medido_em": "2026-12-01",
    "meta": 1000,
    "prazo": "2026-11-22"
   }
@@ -270,59 +274,66 @@
  "saude": [
   {
    "id": "s1",
-   "quando": "25/11 18:07",
-   "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
+   "quando": "01/12 21:14",
+   "rotina": "Central da Luah — atualizar painel",
    "status": "Não rodou",
-   "detalhe": "Não rodou às 10:51; começou com atraso às 18:06 (em andamento)"
+   "detalhe": "Não rodou às 23:37 de 30/11; começou com atraso hoje às 21:14 (esta atualização)"
   },
   {
    "id": "s2",
-   "quando": "25/11 18:06",
+   "quando": "01/12 21:14",
    "rotina": "Bruno Luah — 15 vídeos/dia",
    "status": "Não rodou",
-   "detalhe": "Não rodou às 14:41; começou com atraso às 18:06 (em andamento)"
+   "detalhe": "Não rodou às 14:41; começou com atraso às 21:14 (em andamento)"
   },
   {
    "id": "s3",
-   "quando": "25/11 18:06",
-   "rotina": "Pendências e leads diários",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 07:37; começou com atraso às 18:06 e já atualizou as pendências"
+   "quando": "01/12 21:13",
+   "rotina": "Análise de qualidade (tarefa única)",
+   "status": "Conferir",
+   "detalhe": "Disparou às 21:13; em andamento"
   },
   {
    "id": "s4",
-   "quando": "25/11 17:53",
-   "rotina": "Retomar rotinas paradas por limite de uso",
-   "status": "Concluída",
-   "detalhe": "Rodou às 17:53; nada parado por limite"
+   "quando": "01/12 21:13",
+   "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
+   "status": "Conferir",
+   "detalhe": "Não rodou às 10:51 e 19:51; rodou às 21:13 e terminou em 53 s, rápido demais"
   },
   {
    "id": "s5",
-   "quando": "25/11 07:43",
-   "rotina": "Tendências diárias Bruno Luah",
-   "status": "Conferir",
-   "detalhe": "Disparou às 07:43, mas sem resultado registrado"
+   "quando": "01/12 21:13",
+   "rotina": "Pendências e leads diários",
+   "status": "Não rodou",
+   "detalhe": "Não rodou às 07:37; começou com atraso às 21:13 e concluiu"
   },
   {
    "id": "s6",
-   "quando": "24/11 23:37",
-   "rotina": "Central da Luah — atualizar painel",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 23:37; rodou com atraso hoje às 18:06"
+   "quando": "01/12 21:07",
+   "rotina": "Pessoal — produzir conteúdo @odaara2 e @laaivitoria",
+   "status": "Conferir",
+   "detalhe": "Primeira execução disparada às 21:07; em andamento"
   },
   {
    "id": "s7",
-   "quando": "24/11 19:51",
-   "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
-   "status": "Conferir",
-   "detalhe": "Rodou às 19:51 e terminou em 53 s, rápido demais"
+   "quando": "01/12 20:54",
+   "rotina": "Retomar rotinas paradas por limite de uso",
+   "status": "Concluída",
+   "detalhe": "Rodou às 20:54; nada parado por limite"
   },
   {
    "id": "s8",
-   "quando": "24/11 18:40",
-   "rotina": "Retomar tarefa do @laaivitoria (lembrete)",
+   "quando": "01/12 09:24",
+   "rotina": "Revisão mensal de métricas – Bruno Luah",
    "status": "Concluída",
-   "detalhe": "Lembrete entregue na conversa às 18:40"
+   "detalhe": "Rodou às 09:24"
+  },
+  {
+   "id": "s9",
+   "quando": "01/12 07:43",
+   "rotina": "Tendências diárias Bruno Luah",
+   "status": "Conferir",
+   "detalhe": "Disparou às 07:43, mas sem resultado registrado"
   }
  ],
  "laila_mes": [
@@ -376,9 +387,15 @@
   },
   {
    "mes": "2026-11",
-   "posts": 19,
-   "media_views": 162,
+   "posts": 20,
+   "media_views": 164,
    "maior": 452
+  },
+  {
+   "mes": "2026-12",
+   "posts": 2,
+   "media_views": 137,
+   "maior": 142
   }
  ],
  "bruno_tiktok": [
@@ -553,41 +570,6 @@
  ],
  "agenda": [
   {
-   "inicio": "2026-11-25T19:00",
-   "evento": "Bruno Luah | Lobby ibero Bahia",
-   "local": ""
-  },
-  {
-   "inicio": "2026-11-27T16:00",
-   "evento": "Bruno Luah | Cícero (sexta)",
-   "local": ""
-  },
-  {
-   "inicio": "2026-11-28T16:00",
-   "evento": "Bruno Luah | Pôr do sol brisas",
-   "local": ""
-  },
-  {
-   "inicio": "2026-11-28T21:00",
-   "evento": "Bruno Luah | Noite do Branco",
-   "local": ""
-  },
-  {
-   "inicio": "2026-11-29T12:00",
-   "evento": "Bruno Luah | Cícero (domingo)",
-   "local": ""
-  },
-  {
-   "inicio": "2026-12-01T16:00",
-   "evento": "Bruno Luah | PDS mar",
-   "local": ""
-  },
-  {
-   "inicio": "2026-12-01T19:45",
-   "evento": "Bruno Luah | Lobby sol premium",
-   "local": "Mata de São João"
-  },
-  {
    "inicio": "2026-12-02T19:00",
    "evento": "Bruno Luah | Lobby ibero Bahia",
    "local": ""
@@ -700,6 +682,36 @@
   {
    "inicio": "2026-12-25T16:00",
    "evento": "Bruno Luah | Cícero (sexta)",
+   "local": ""
+  },
+  {
+   "inicio": "2026-12-26T16:00",
+   "evento": "Bruno Luah | Pôr do sol brisas",
+   "local": ""
+  },
+  {
+   "inicio": "2026-12-26T21:00",
+   "evento": "Bruno Luah | Noite do Branco",
+   "local": ""
+  },
+  {
+   "inicio": "2026-12-27T12:00",
+   "evento": "Bruno Luah | Cícero (domingo)",
+   "local": ""
+  },
+  {
+   "inicio": "2026-12-29T16:00",
+   "evento": "Bruno Luah | PDS mar",
+   "local": ""
+  },
+  {
+   "inicio": "2026-12-29T19:45",
+   "evento": "Bruno Luah | Lobby sol premium",
+   "local": "Mata de São João"
+  },
+  {
+   "inicio": "2026-12-30T19:00",
+   "evento": "Bruno Luah | Lobby ibero Bahia",
    "local": ""
   }
  ]
