@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T21:25:00-03:00",
+ "atualizado": "2026-12-01T23:55:00-03:00",
  "pendencias": [
   {
    "id": "p1",
@@ -151,6 +151,13 @@
    "freq": "Mensal",
    "frente": "Bruno Luah",
    "rotina": "Revisão mensal de métricas e funil do Bruno"
+  },
+  {
+   "id": "r13",
+   "quando": "Seg · 18:17",
+   "freq": "Toda semana",
+   "frente": "Laila Luah",
+   "rotina": "Revisão semanal das contas da Laila (@lailaluah, @odaara2, @laaivitoria) e ajustes da produção"
   }
  ],
  "clientes": [
@@ -274,62 +281,69 @@
  "saude": [
   {
    "id": "s1",
-   "quando": "01/12 21:14",
+   "quando": "01/12 23:37",
    "rotina": "Central da Luah — atualizar painel",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 23:37 de 30/11; começou com atraso hoje às 21:14 (esta atualização)"
+   "status": "Concluída",
+   "detalhe": "Rodou no horário (esta atualização)"
   },
   {
    "id": "s2",
-   "quando": "01/12 21:14",
-   "rotina": "Bruno Luah — 15 vídeos/dia",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 14:41; começou com atraso às 21:14 (em andamento)"
+   "quando": "01/12 22:53",
+   "rotina": "Retomar rotinas paradas por limite de uso",
+   "status": "Concluída",
+   "detalhe": "Rodou às 22:53; nada parado por limite"
   },
   {
    "id": "s3",
-   "quando": "01/12 21:13",
-   "rotina": "Análise de qualidade (tarefa única)",
-   "status": "Conferir",
-   "detalhe": "Disparou às 21:13; em andamento"
+   "quando": "01/12 21:14",
+   "rotina": "Bruno Luah — 15 vídeos/dia",
+   "status": "Concluída",
+   "detalhe": "Não rodou às 14:41; rodou com atraso às 21:14 e concluiu em 26 min"
   },
   {
    "id": "s4",
+   "quando": "01/12 21:13",
+   "rotina": "Pendências e leads diários",
+   "status": "Concluída",
+   "detalhe": "Não rodou às 07:37; rodou com atraso às 21:13 e concluiu"
+  },
+  {
+   "id": "s5",
+   "quando": "01/12 21:13",
+   "rotina": "Análise de qualidade (tarefa única)",
+   "status": "Concluída",
+   "detalhe": "Concluiu em 20 min"
+  },
+  {
+   "id": "s6",
    "quando": "01/12 21:13",
    "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
    "status": "Conferir",
    "detalhe": "Não rodou às 10:51 e 19:51; rodou às 21:13 e terminou em 53 s, rápido demais"
   },
   {
-   "id": "s5",
-   "quando": "01/12 21:13",
-   "rotina": "Pendências e leads diários",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 07:37; começou com atraso às 21:13 e concluiu"
-  },
-  {
-   "id": "s6",
+   "id": "s7",
    "quando": "01/12 21:07",
    "rotina": "Pessoal — produzir conteúdo @odaara2 e @laaivitoria",
-   "status": "Conferir",
-   "detalhe": "Primeira execução disparada às 21:07; em andamento"
-  },
-  {
-   "id": "s7",
-   "quando": "01/12 20:54",
-   "rotina": "Retomar rotinas paradas por limite de uso",
    "status": "Concluída",
-   "detalhe": "Rodou às 20:54; nada parado por limite"
+   "detalhe": "Primeira execução; concluiu em 38 min"
   },
   {
    "id": "s8",
+   "quando": "01/12 16:41",
+   "rotina": "@lailaluah — manter 15 posts/dia agendados",
+   "status": "Não rodou",
+   "detalhe": "Não rodou às 06:41, 11:41 nem 16:41 (última execução em 23/11)"
+  },
+  {
+   "id": "s9",
    "quando": "01/12 09:24",
    "rotina": "Revisão mensal de métricas – Bruno Luah",
    "status": "Concluída",
    "detalhe": "Rodou às 09:24"
   },
   {
-   "id": "s9",
+   "id": "s10",
    "quando": "01/12 07:43",
    "rotina": "Tendências diárias Bruno Luah",
    "status": "Conferir",
@@ -394,8 +408,8 @@
   {
    "mes": "2026-12",
    "posts": 2,
-   "media_views": 137,
-   "maior": 142
+   "media_views": 160,
+   "maior": 173
   }
  ],
  "bruno_tiktok": [
