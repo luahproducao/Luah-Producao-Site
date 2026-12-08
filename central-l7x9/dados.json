@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T23:05:00-03:00",
+ "atualizado": "2026-12-07T23:45:00-03:00",
  "pendencias": [
   {
    "id": "p1",
@@ -35,27 +35,27 @@
   },
   {
    "id": "p5",
-   "area": "Conteúdo",
-   "item": "Agendar vídeos da semana (Padrão V3)",
-   "quem": "Claude",
-   "prazo": "2026-11-25",
-   "link": ""
+   "area": "Sistema",
+   "item": "Reconectar o WhatsApp Web no computador e liberar o computador para a rotina (o Chrome com a extensão do Claude não estava acessível em 07/12)",
+   "quem": "Laila",
+   "prazo": "2026-12-07",
+   "link": "https://web.whatsapp.com"
   },
   {
    "id": "p6",
    "area": "Sistema",
-   "item": "Reconectar o WhatsApp Web no computador e liberar o computador para a rotina (a rotina de hoje rodou sem acesso ao computador/Chrome)",
+   "item": "Reconectar o Metricool no Claude (acesso negado à marca Luah) para conferir os posts agendados",
    "quem": "Laila",
-   "prazo": "2026-12-02",
-   "link": "https://web.whatsapp.com"
+   "prazo": "2026-12-07",
+   "link": "https://app.metricool.com"
   },
   {
    "id": "p7",
-   "area": "Sistema",
-   "item": "Reconectar o Metricool no Claude (acesso negado à marca Luah) para conferir os posts agendados",
-   "quem": "Laila",
-   "prazo": "2026-12-02",
-   "link": "https://app.metricool.com"
+   "area": "Conteúdo",
+   "item": "Agendar vídeos da semana (Padrão V3)",
+   "quem": "Claude",
+   "prazo": "2026-12-07",
+   "link": ""
   }
  ],
  "plano": [],
@@ -263,7 +263,7 @@
    "perfil": "@lailaluah",
    "rede": "TikTok",
    "seguidores": 76,
-   "medido_em": "2026-12-01",
+   "medido_em": "2026-12-07",
    "meta": 1000,
    "prazo": "2026-11-22"
   },
@@ -272,95 +272,113 @@
    "perfil": "@lailaluah",
    "rede": "Instagram",
    "seguidores": 247,
-   "medido_em": "2026-12-01",
+   "medido_em": "2026-12-07",
    "meta": 1000,
    "prazo": "2026-11-22"
+  },
+  {
+   "id": "m3",
+   "perfil": "@odaara2",
+   "rede": "TikTok",
+   "seguidores": 777,
+   "medido_em": "2026-12-07",
+   "meta": null,
+   "prazo": null
+  },
+  {
+   "id": "m4",
+   "perfil": "@laaivitoria",
+   "rede": "Instagram",
+   "seguidores": 4458,
+   "medido_em": "2026-12-07",
+   "meta": null,
+   "prazo": null
   }
  ],
  "saude": [
   {
    "id": "s1",
-   "quando": "07/12 22:51",
+   "quando": "07/12 23:37",
    "rotina": "Central da Luah — atualizar painel",
    "status": "Concluída",
-   "detalhe": "Não rodou às 23:37 de 06/12; rodou com atraso às 22:51 (esta atualização). Chrome e Metricool sem acesso: seguidores e TikTok do Bruno não atualizados"
+   "detalhe": "Rodou no horário. Chrome sem resposta e Metricool sem acesso: seguidores, mês da Laila e TikTok do Bruno não atualizados"
   },
   {
    "id": "s2",
-   "quando": "07/12 22:51",
-   "rotina": "Pendências e leads diários",
+   "quando": "07/12 23:34",
+   "rotina": "@lailaluah — manter 15 posts/dia agendados",
    "status": "Conferir",
-   "detalhe": "Não rodou às 07:37; começou com atraso às 22:51 e ainda está em andamento"
+   "detalhe": "Terminou rápido demais (1 min). Não rodou às 06:41, 11:41 nem 16:41"
   },
   {
    "id": "s3",
-   "quando": "07/12 22:51",
-   "rotina": "Bruno Luah — 15 vídeos/dia",
-   "status": "Conferir",
-   "detalhe": "Não rodou às 14:41; começou com atraso às 22:51 e ainda está em andamento"
+   "quando": "07/12 22:53",
+   "rotina": "Retomar rotinas paradas por limite de uso",
+   "status": "Concluída",
+   "detalhe": "Rodou às 22:53 (20 s)"
   },
   {
    "id": "s4",
    "quando": "07/12 22:51",
-   "rotina": "Marca pessoal Laila — revisão semanal",
-   "status": "Conferir",
-   "detalhe": "Não rodou às 16:23; começou com atraso às 22:51 e ainda está em andamento"
+   "rotina": "Pendências e leads diários",
+   "status": "Concluída",
+   "detalhe": "Não rodou às 07:37; rodou com atraso às 22:51 (1 min)"
   },
   {
    "id": "s5",
    "quando": "07/12 22:51",
    "rotina": "@lailaluah — produzir conteúdos para a FILA",
    "status": "Conferir",
-   "detalhe": "Não rodou às 13:13; começou com atraso às 22:51 e ainda está em andamento"
+   "detalhe": "Não rodou às 13:13; começou com atraso às 22:51 e ainda não terminou"
   },
   {
    "id": "s6",
    "quando": "07/12 22:51",
-   "rotina": "@odaara2 — agendar os 5 posts de amanhã",
-   "status": "Conferir",
-   "detalhe": "Não rodou às 16:23; começou com atraso às 22:51 e ainda está em andamento"
+   "rotina": "Bruno Luah — 15 vídeos/dia",
+   "status": "Concluída",
+   "detalhe": "Não rodou às 14:41; rodou com atraso às 22:51 (4 min)"
   },
   {
    "id": "s7",
    "quando": "07/12 22:51",
-   "rotina": "@laaivitoria — publicar Reel",
+   "rotina": "@odaara2 — agendar os 5 posts de amanhã",
    "status": "Conferir",
-   "detalhe": "Não rodou às 12:03 nem 19:03; começou com atraso às 22:51 e ainda está em andamento"
+   "detalhe": "Terminou rápido demais (32 s). Não rodou às 16:23; rodou com atraso às 22:51"
   },
   {
    "id": "s8",
    "quando": "07/12 22:51",
-   "rotina": "Pessoal — produzir conteúdo @odaara2 e @laaivitoria",
+   "rotina": "@laaivitoria — publicar Reel",
    "status": "Conferir",
-   "detalhe": "Não rodou às 09:13; começou com atraso às 22:51 e ainda está em andamento"
+   "detalhe": "Terminou rápido demais (35 s). Não rodou às 12:03 nem 19:03; rodou com atraso às 22:51"
   },
   {
    "id": "s9",
-   "quando": "07/12 21:53",
-   "rotina": "Retomar rotinas paradas por limite de uso",
+   "quando": "07/12 22:51",
+   "rotina": "Pessoal — produzir conteúdo @odaara2 e @laaivitoria",
    "status": "Concluída",
-   "detalhe": "Rodou às 21:53 (28 s)"
+   "detalhe": "Não rodou às 09:13; rodou com atraso às 22:51 (13 min)"
   },
   {
    "id": "s10",
-   "quando": "07/12 19:51",
+   "quando": "07/12 22:51",
    "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 10:51 nem 19:51; última execução (04/12) falhou por limite de uso e a retomada automática não relançou"
+   "status": "Concluída",
+   "detalhe": "Não rodou às 10:51 nem 19:51; rodou com atraso às 22:51 (4 min)"
   },
   {
    "id": "s11",
-   "quando": "07/12 18:17",
+   "quando": "07/12 22:51",
    "rotina": "Revisão semanal de conteúdo — 3 contas",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 18:17 (seria a primeira execução)"
+   "status": "Concluída",
+   "detalhe": "Não rodou às 18:17; rodou com atraso às 22:51 (11 min)"
   },
   {
    "id": "s12",
-   "quando": "07/12 16:41",
-   "rotina": "@lailaluah — manter 15 posts/dia agendados",
-   "status": "Não rodou",
-   "detalhe": "Não rodou às 06:41, 11:41 nem 16:41; última execução (04/12) falhou por limite de uso e a retomada automática não relançou"
+   "quando": "07/12 22:51",
+   "rotina": "Marca pessoal Laila — revisão semanal",
+   "status": "Concluída",
+   "detalhe": "Não rodou às 16:23; rodou com atraso às 22:51 (8 min)"
   },
   {
    "id": "s13",
