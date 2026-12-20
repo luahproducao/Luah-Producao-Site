@@ -109,7 +109,7 @@ a{color:var(--gold)}
 @media(max-width:430px){.more{padding:8px 10px;font-size:13px}.group .gb{padding:16px 14px}}
 
 /* choice bar */
-.choice{position:sticky;bottom:0;z-index:5;background:#111112;border-top:1px solid var(--gold);padding:12px max(5vw,16px) calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;justify-content:space-between}
+.choice{position:sticky;bottom:0;z-index:5;margin:28px calc(-1*max(5vw,18px)) calc(-1*clamp(56px,8vw,110px));background:#111112;border-top:1px solid var(--gold);padding:12px max(5vw,16px) calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;justify-content:space-between}
 .choice .count{font-weight:600;color:var(--ink)}
 .choice .btns{display:flex;gap:10px;flex-wrap:wrap}
 .choice .btn{min-height:46px;padding:0 18px}
@@ -215,8 +215,6 @@ footer p{color:var(--ink3);margin:4px 0 0;font-weight:400}
   <p class="lead">Cada atração pode ser contratada separadamente. Toque em Detalhes para saber como cada uma funciona, marque o que interessa e envie a escolha para a Luah Produção. Nesta etapa não fechamos pacote nem valores.</p>
   <div class="groups" id="groups"></div>
  </div>
-</section>
-
 <div class="choice" id="choice">
  <span class="count" id="count">Marque as atrações para montar a sua escolha</span>
  <span class="btns">
@@ -224,6 +222,9 @@ footer p{color:var(--ink3);margin:4px 0 0;font-weight:400}
   <button class="btn line" id="copy" type="button" aria-disabled="true">Copiar lista</button>
  </span>
 </div>
+</section>
+
+
 
 <section class="band" id="alinhar">
  <div class="wrap">
