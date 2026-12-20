@@ -108,6 +108,7 @@ a{color:var(--gold)}
 @media(max-width:760px){.groups{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:430px){.more{padding:8px 10px;font-size:13px}.group .gb{padding:16px 14px}}
 
+.extra{margin-top:18px;border:1px solid var(--gold);background:var(--bg);padding:22px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.extra>div{flex:1 1 320px}.extra h3{font-size:28px;margin-bottom:8px}.extra p{margin:0;color:var(--ink2)}
 /* choice bar */
 .choice{position:sticky;bottom:0;z-index:5;margin:28px calc(-1*max(5vw,18px)) calc(-1*clamp(56px,8vw,110px));background:#111112;border-top:1px solid var(--gold);padding:12px max(5vw,16px) calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;justify-content:space-between}
 .choice .count{font-weight:600;color:var(--ink)}
@@ -212,8 +213,9 @@ footer p{color:var(--ink3);margin:4px 0 0;font-weight:400}
  <div class="wrap">
   <div class="kick">Atrações</div>
   <h2>Monte a Lavagem do <em>condomínio</em></h2>
-  <p class="lead">Cada atração pode ser contratada separadamente. Toque em Detalhes para saber como cada uma funciona, marque o que interessa e envie a escolha para a Luah Produção. Nesta etapa não fechamos pacote nem valores.</p>
+  <p class="lead">Cada atração pode ser contratada separadamente. Toque em Detalhes para saber como cada uma funciona, marque o que interessa e envie a escolha para a Luah Produção. Nesta etapa não fechamos pacote nem valores. E se o condomínio precisar de algo fora da lista, a Luah Produção traz outras atrações a partir dessa necessidade.</p>
   <div class="groups" id="groups"></div>
+  <div class="extra"><div><h3>Precisa de algo que não está aqui?</h3><p>A Luah Produção traz outras atrações a partir da necessidade do condomínio. Conte o que vocês imaginam para a festa, e a gente busca e monta junto.</p></div><a class="btn line" href="https://wa.me/5571994035546?text=Ol%C3%A1%2C%20Luah%20Produ%C3%A7%C3%A3o!%20Somos%20do%20Condom%C3%ADnio%20Para%C3%ADso%20e%20queremos%20conversar%20sobre%20outras%20atra%C3%A7%C3%B5es%20para%20a%20Lavagem%20de%2023%2F01%2F2027." target="_blank" rel="noopener">Pedir outra atração</a></div>
  </div>
 <div class="choice" id="choice">
  <span class="count" id="count">Marque as atrações para montar a sua escolha</span>
