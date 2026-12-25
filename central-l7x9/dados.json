@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T11:26:00-03:00",
+ "atualizado": "2026-12-25T15:56:00-03:00",
  "pendencias": [
   {
    "id": "p1",
@@ -305,101 +305,101 @@
  "saude": [
   {
    "id": "s1",
-   "quando": "19/12 11:17",
+   "quando": "25/12 15:45",
    "rotina": "Central da Luah — atualizar posts, seguidores e rotinas",
    "status": "Conferir",
-   "detalhe": "Era para 18/12 23:37; rodou atrasada. Seguidores atualizados; Drive inacessível (plano ficou como estava), TikTok Studio deslogado (mês da Laila ficou como estava), Metricool sem acesso"
+   "detalhe": "Era para 24/12 23:37; rodou com 16 h de atraso. Chrome e Metricool sem acesso (seguidores, mês da Laila e TikTok do Bruno ficaram como estavam); agendados.txt não encontrado e pastas do Bruno não conectadas (plano ficou como estava)"
   },
   {
    "id": "s2",
-   "quando": "19/12 11:17",
-   "rotina": "@lailaluah — manter 15 posts/dia agendados",
+   "quando": "25/12 15:45",
+   "rotina": "Bruno Luah — 15 vídeos/dia",
    "status": "Conferir",
-   "detalhe": "Terminou rápido demais (39 s); rodou atrasada (06:41 de hoje e 16:41 de 18/12 não rodaram no horário)"
+   "detalhe": "Era 14:41; começou atrasada às 15:45 e ainda estava rodando"
   },
   {
    "id": "s3",
-   "quando": "19/12 10:53",
+   "quando": "25/12 14:53",
    "rotina": "Retomar rotinas paradas por limite de uso",
    "status": "Concluída",
-   "detalhe": "Rodou no horário (43 s)"
+   "detalhe": "Rodou no horário (29 s)"
   },
   {
    "id": "s4",
-   "quando": "19/12 10:51",
-   "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
-   "status": "Conferir",
-   "detalhe": "Terminou rápido demais (1,5 min)"
+   "quando": "25/12 13:33",
+   "rotina": "Check-in das 6 horas",
+   "status": "Concluída",
+   "detalhe": "Rodou no horário (39 s)"
   },
   {
    "id": "s5",
-   "quando": "19/12 09:13",
-   "rotina": "Pessoal — produzir conteúdo @odaara2 e @laaivitoria",
+   "quando": "25/12 13:13",
+   "rotina": "@lailaluah — produzir conteúdos para a FILA",
    "status": "Não rodou",
-   "detalhe": "Não disparou no horário (computador da Laila provavelmente desconectado); disparou atrasada hoje às 11:17 e ainda estava rodando"
+   "detalhe": "Sem execução desde 18/12 (precisa do computador da Laila ligado)"
   },
   {
    "id": "s6",
-   "quando": "19/12 07:44",
+   "quando": "25/12 12:03",
+   "rotina": "@laaivitoria — publicar Reel",
+   "status": "Não rodou",
+   "detalhe": "Sem execução desde 19/12 (precisa do computador da Laila ligado)"
+  },
+  {
+   "id": "s7",
+   "quando": "25/12 11:41",
+   "rotina": "@lailaluah — manter 15 posts/dia agendados",
+   "status": "Não rodou",
+   "detalhe": "06:41 de hoje e 16:41 de 24/12 também não rodaram; sem execução desde 19/12"
+  },
+  {
+   "id": "s8",
+   "quando": "25/12 10:51",
+   "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
+   "status": "Não rodou",
+   "detalhe": "19:51 de 24/12 também não rodou; sem execução desde 19/12"
+  },
+  {
+   "id": "s9",
+   "quando": "25/12 09:13",
+   "rotina": "Pessoal — produzir conteúdo @odaara2 e @laaivitoria",
+   "status": "Não rodou",
+   "detalhe": "Sem execução desde 19/12 (precisa do computador da Laila ligado)"
+  },
+  {
+   "id": "s10",
+   "quando": "25/12 07:44",
    "rotina": "Tendências diárias Bruno Luah",
    "status": "Concluída",
    "detalhe": "Rodou no horário (1 min)"
   },
   {
-   "id": "s7",
-   "quando": "19/12 07:37",
+   "id": "s11",
+   "quando": "25/12 07:37",
    "rotina": "Pendências e leads diários",
    "status": "Não rodou",
-   "detalhe": "Não disparou no horário (computador da Laila provavelmente desconectado); disparou atrasada hoje às 11:17 e ainda estava rodando"
-  },
-  {
-   "id": "s8",
-   "quando": "19/12 07:33",
-   "rotina": "Check-in das 6 horas",
-   "status": "Não rodou",
-   "detalhe": "Não disparou no horário; próximo às 13:33"
-  },
-  {
-   "id": "s9",
-   "quando": "19/12 04:03",
-   "rotina": "Resumo da manhã",
-   "status": "Concluída",
-   "detalhe": "Rodou (9 min)"
-  },
-  {
-   "id": "s10",
-   "quando": "18/12 19:33",
-   "rotina": "Check-in das 6 horas",
-   "status": "Concluída",
-   "detalhe": "Rodou no horário (1,5 min)"
-  },
-  {
-   "id": "s11",
-   "quando": "18/12 19:03",
-   "rotina": "@laaivitoria — publicar Reel",
-   "status": "Não rodou",
-   "detalhe": "Não disparou no horário (computador da Laila provavelmente desconectado); disparou atrasada hoje às 11:17 e ainda estava rodando"
+   "detalhe": "Sem execução desde 19/12 (precisa do computador da Laila ligado)"
   },
   {
    "id": "s12",
-   "quando": "18/12 16:23",
-   "rotina": "@odaara2 — agendar os 5 posts de amanhã",
-   "status": "Não rodou",
-   "detalhe": "Não disparou no horário (computador da Laila provavelmente desconectado); disparou atrasada hoje às 11:17 e ainda estava rodando"
+   "quando": "25/12 04:03",
+   "rotina": "Resumo da manhã",
+   "status": "Concluída",
+   "detalhe": "Rodou (5 min)"
   },
   {
    "id": "s13",
-   "quando": "18/12 14:41",
-   "rotina": "Bruno Luah — 15 vídeos/dia",
-   "status": "Concluída",
-   "detalhe": "Rodou no horário (3 min)"
+   "quando": "24/12 19:03",
+   "rotina": "@laaivitoria — publicar Reel",
+   "status": "Não rodou",
+   "detalhe": "Sem execução desde 19/12"
   },
   {
    "id": "s14",
-   "quando": "18/12 14:37",
-   "rotina": "@lailaluah — produzir conteúdos para a FILA",
-   "status": "Concluída",
-   "detalhe": "Rodou atrasada (era 13:13), 2,6 min"
+   "quando": "24/12 16:23",
+   "rotina": "@odaara2 — agendar os 5 posts de amanhã",
+   "status": "Não rodou",
+   "detalhe": "Sem execução desde 19/12 (precisa do computador da Laila ligado)"
   }
  ],
  "laila_mes": [
@@ -636,36 +636,6 @@
  ],
  "agenda": [
   {
-   "inicio": "2026-12-19T16:00",
-   "evento": "Bruno Luah | Pôr do sol brisas",
-   "local": ""
-  },
-  {
-   "inicio": "2026-12-19T21:00",
-   "evento": "Bruno Luah | Noite do Branco",
-   "local": ""
-  },
-  {
-   "inicio": "2026-12-20T12:00",
-   "evento": "Bruno Luah | Cícero (domingo)",
-   "local": ""
-  },
-  {
-   "inicio": "2026-12-22T16:00",
-   "evento": "Bruno Luah | PDS mar",
-   "local": ""
-  },
-  {
-   "inicio": "2026-12-22T19:45",
-   "evento": "Bruno Luah | Lobby sol premium",
-   "local": "Mata de São João"
-  },
-  {
-   "inicio": "2026-12-23T19:00",
-   "evento": "Bruno Luah | Lobby ibero Bahia",
-   "local": ""
-  },
-  {
    "inicio": "2026-12-25T16:00",
    "evento": "Bruno Luah | Cícero (sexta)",
    "local": ""
@@ -787,6 +757,41 @@
   },
   {
    "inicio": "2027-01-17T12:00",
+   "evento": "Bruno Luah | Cícero (domingo)",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-19T16:00",
+   "evento": "Bruno Luah | PDS mar",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-19T19:45",
+   "evento": "Bruno Luah | Lobby sol premium",
+   "local": "Mata de São João"
+  },
+  {
+   "inicio": "2027-01-20T19:00",
+   "evento": "Bruno Luah | Lobby ibero Bahia",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-22T16:00",
+   "evento": "Bruno Luah | Cícero (sexta)",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-23T16:00",
+   "evento": "Bruno Luah | Pôr do sol brisas",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-23T21:00",
+   "evento": "Bruno Luah | Noite do Branco",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-24T12:00",
    "evento": "Bruno Luah | Cícero (domingo)",
    "local": ""
   }
