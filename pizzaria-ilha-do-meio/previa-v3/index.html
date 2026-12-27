@@ -121,7 +121,9 @@ button.it,button.row{cursor:pointer;-webkit-tap-highlight-color:transparent}
 button.it:hover .nm,button.it:focus-visible .nm,button.row:hover .n,button.row:focus-visible .n{text-decoration:underline;text-underline-offset:3px}
 button.it:focus-visible,button.row:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 @container (max-width:540px){
- .sh{padding-left:calc(44 * var(--u));padding-right:calc(44 * var(--u))}
+ .sh:not(.cover){padding-left:calc(44 * var(--u));padding-right:calc(44 * var(--u))}
+ .cover{padding-bottom:calc(84 * var(--u))}
+ .cover h1{margin-top:calc(10 * var(--u))}
  .trad .cols,.esp .cols,.beb .cols{grid-template-columns:1fr}
  .cols ul+ul,.cols>div+div{margin-top:0}
  .trad .cols ul:first-child li:last-child .it,.esp .cols ul:first-child li:last-child .it{border-bottom:.6px solid var(--rule)}
