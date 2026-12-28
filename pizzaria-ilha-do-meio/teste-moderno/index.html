@@ -244,6 +244,7 @@ button.it{position:relative;padding-right:40px!important}
 button.it::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;
 border:1.3px solid currentColor;display:grid;place-items:center;font:500 18px/1 "DM Sans",sans-serif;opacity:.75}
 button.it:active::after{background:#1f7a45;color:#fff;border-color:#1f7a45;opacity:1}
+body.busca .sh{height:auto!important;min-height:0!important;aspect-ratio:auto!important;padding-bottom:24px!important}body.busca .foot,body.busca .art,body.busca .cav.tg,body.busca .cav.tg2{display:none!important}body.busca li{opacity:1!important;transform:none!important}
 </style></head><body>
 <nav class="top" aria-label="Categorias do cardápio"><div><a href="#tradicionais">Tradicionais</a><a href="#especiais">Especiais</a><a href="#doces">Doces e sobremesas</a><a href="#tabua">Tábua de frios</a><a href="#vinhos">Vinhos</a><a href="#bebidas">Bebidas</a></div></nav><header class="hero"><img src="../a/cover_glass.webp" alt=""><p class="k">PIZZARIA</p><h1>Roberto e Sheila</h1>
 <p class="cav">Que bom dividir este momento com você.</p>
@@ -353,4 +354,4 @@ if("IntersectionObserver" in window){
 }
 }</script>
 <script>{const n=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();const q=document.getElementById("busca"),nd=document.getElementById("nada");
-q.addEventListener("input",()=>{const v=n(q.value.trim());let any=0;document.querySelectorAll("main .sw:not(#capa)").forEach(sec=>{let c=0;sec.querySelectorAll("li").forEach(li=>{const m=!v||n(li.textContent).includes(v);li.style.display=m?"":"none";if(m)c++});sec.style.display=(!v||c)?"":"none";if(c)any=1;if(v)sec.classList.add("in")});nd.style.display=v&&!any?"block":"none"})}</script></body></html>
+q.addEventListener("input",()=>{const v=n(q.value.trim());let any=0;document.querySelectorAll("main .sw:not(#capa)").forEach(sec=>{let c=0;sec.querySelectorAll("li").forEach(li=>{const m=!v||n(li.textContent).includes(v);li.style.display=m?"":"none";if(m)c++});sec.style.display=(!v||c)?"":"none";if(c)any=1;if(v)sec.classList.add("in")});document.body.classList.toggle("busca",!!v);nd.style.display=v&&!any?"block":"none"})}</script></body></html>
