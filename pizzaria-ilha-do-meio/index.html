@@ -325,7 +325,7 @@ setTimeout(()=>secs.forEach(s=>{const r=s.getBoundingClientRect();if(r.top<inner
 const links=[...document.querySelectorAll("nav.top a")];
 if("IntersectionObserver" in window){
  const map=new Map(links.map(a=>[a.getAttribute("href").slice(1),a]));
- const no=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const a=map.get(e.target.id);if(!a)return;links.forEach(l=>l.removeAttribute("aria-current"));a.setAttribute("aria-current","true");if(!R)a.scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"})}),{rootMargin:"-45% 0px -50% 0px"});
+ const no=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const a=map.get(e.target.id);if(!a)return;links.forEach(l=>l.removeAttribute("aria-current"));a.setAttribute("aria-current","true");const w=a.parentElement;w.scrollTo({left:a.offsetLeft-(w.clientWidth-a.offsetWidth)/2,behavior:R?"auto":"smooth"})}),{rootMargin:"-45% 0px -50% 0px"});
  document.querySelectorAll("section.sw[id],#tabua").forEach(s=>no.observe(s));
 }
 }</script>
