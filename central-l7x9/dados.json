@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T00:20:00-03:00",
+ "atualizado": "2026-12-28T18:20:00-03:00",
  "pendencias": [
   {
    "id": "p1",
@@ -36,7 +36,7 @@
   {
    "id": "p5",
    "area": "Sistema",
-   "item": "Reconectar o WhatsApp Web no computador (em 26/12 o Chrome com a extensão do Claude ainda não respondeu; leads sem leitura desde 07/12)",
+   "item": "Reconectar o WhatsApp Web no computador (em 28/12 o Chrome abriu, mas o WhatsApp pede QR code; leads sem leitura desde 07/12)",
    "quem": "Laila",
    "prazo": "2026-12-08",
    "link": "https://web.whatsapp.com"
@@ -44,7 +44,7 @@
   {
    "id": "p6",
    "area": "Sistema",
-   "item": "Reconectar o Metricool no Claude (sem acesso desde 08/12, ainda em 26/12) para conferir os posts agendados",
+   "item": "Reconectar o Metricool no Claude (sem acesso desde 08/12, ainda em 28/12) para conferir os posts agendados",
    "quem": "Laila",
    "prazo": "2026-12-08",
    "link": "https://app.metricool.com"
@@ -87,13 +87,6 @@
    "freq": "Todo dia",
    "frente": "Pessoal",
    "rotina": "Produz vídeos para @odaara2 e @laaivitoria"
-  },
-  {
-   "id": "r5",
-   "quando": "10:51 · 19:51",
-   "freq": "Todo dia",
-   "frente": "Pessoal",
-   "rotina": "@laaivitoria: deixa de seguir quem não segue de volta"
   },
   {
    "id": "r6",
@@ -263,7 +256,7 @@
    "perfil": "@lailaluah",
    "rede": "TikTok",
    "seguidores": 76,
-   "medido_em": "2026-12-19",
+   "medido_em": "2026-12-28",
    "meta": 1000,
    "prazo": "2026-11-22"
   },
@@ -298,80 +291,108 @@
  "saude": [
   {
    "id": "s1",
-   "quando": "27/12 00:05",
-   "rotina": "Central da Luah — atualizar posts, seguidores e rotinas",
-   "status": "Conferir",
-   "detalhe": "Era 23:37; começou com atraso. Chrome e Metricool sem acesso (seguidores, mês da Laila e TikTok do Bruno ficaram como estavam); agendados.txt não encontrado e pastas do Bruno não conectadas (plano ficou como estava)"
+   "quando": "28/12 17:53",
+   "rotina": "Retomar rotinas paradas por limite de uso",
+   "status": "Concluída",
+   "detalhe": "Checagem de hora em hora; nenhuma falha por limite nas últimas 24 h"
   },
   {
    "id": "s2",
-   "quando": "26/12 23:53",
-   "rotina": "Retomar rotinas paradas por limite de uso",
-   "status": "Concluída",
-   "detalhe": "Rodou no horário (22 s)"
+   "quando": "28/12 16:41",
+   "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
+   "status": "Conferir",
+   "detalhe": "Rodou atrasada às 18:06 e terminou em 43 s (rápido demais)"
   },
   {
    "id": "s3",
-   "quando": "26/12 19:51",
-   "rotina": "@laaivitoria — deixar de seguir quem não segue de volta",
-   "status": "Conferir",
-   "detalhe": "Rodou no horário e terminou rápido demais (52 s)"
+   "quando": "28/12 16:23",
+   "rotina": "@odaara2 — agendar no TikTok os posts de amanhã",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário (computador provavelmente indisponível); começou atrasada às 18:06, em andamento"
   },
   {
    "id": "s4",
-   "quando": "26/12 19:41",
-   "rotina": "@lailaluah — manter 15 posts/dia agendados",
-   "status": "Conferir",
-   "detalhe": "Era 16:41; rodou às 19:41 e terminou rápido demais (32 s)"
+   "quando": "28/12 16:23",
+   "rotina": "Marca pessoal Laila — revisão semanal",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário; começou atrasada às 18:06, em andamento"
   },
   {
    "id": "s5",
-   "quando": "26/12 19:03",
-   "rotina": "@laaivitoria — publicar Reel",
-   "status": "Concluída",
-   "detalhe": "Rodou no horário (4 min)"
+   "quando": "28/12 14:41",
+   "rotina": "Bruno Luah — 15 vídeos/dia (amanhã)",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
   },
   {
    "id": "s6",
-   "quando": "26/12 16:23",
-   "rotina": "@odaara2 — agendar os 5 posts de amanhã",
-   "status": "Concluída",
-   "detalhe": "Rodou no horário (4 min)"
+   "quando": "28/12 13:13",
+   "rotina": "@lailaluah — produzir conteúdos para a FILA",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
   },
   {
    "id": "s7",
-   "quando": "26/12 14:41",
-   "rotina": "Bruno Luah — 15 vídeos/dia",
-   "status": "Conferir",
-   "detalhe": "Rodou no horário e terminou rápido demais (1 min 53 s)"
+   "quando": "28/12 12:03",
+   "rotina": "@laaivitoria — publicar Reel (12h)",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
   },
   {
    "id": "s8",
-   "quando": "26/12 13:13",
-   "rotina": "@lailaluah — produzir conteúdos para a FILA",
-   "status": "Conferir",
-   "detalhe": "Rodou no horário e terminou rápido demais (1 min 53 s)"
+   "quando": "28/12 11:41",
+   "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário"
   },
   {
    "id": "s9",
-   "quando": "26/12 09:13",
-   "rotina": "Pessoal — produzir conteúdo @odaara2 e @laaivitoria",
-   "status": "Concluída",
-   "detalhe": "Rodou no horário (14 min)"
+   "quando": "28/12 09:13",
+   "rotina": "Pessoal — produzir @odaara2 e @laaivitoria",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
   },
   {
    "id": "s10",
-   "quando": "26/12 07:43",
+   "quando": "28/12 07:43",
    "rotina": "Tendências diárias Bruno Luah",
    "status": "Concluída",
-   "detalhe": "Rodou no horário (56 s)"
+   "detalhe": "Rodou às 07:44 (só sugere)"
   },
   {
    "id": "s11",
-   "quando": "26/12 07:37",
+   "quando": "28/12 07:37",
    "rotina": "Pendências e leads diários",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário; começou atrasada às 18:07"
+  },
+  {
+   "id": "s12",
+   "quando": "28/12 06:41",
+   "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário"
+  },
+  {
+   "id": "s13",
+   "quando": "27/12 23:37",
+   "rotina": "Central da Luah — atualizar",
+   "status": "Conferir",
+   "detalhe": "Não rodou no horário; rodou às 18:07 de 28/12 (esta atualização). Instagram deslogado no Chrome e Metricool sem acesso"
+  },
+  {
+   "id": "s14",
+   "quando": "27/12 21:31",
+   "rotina": "Conferir central da Luah (conferência única)",
    "status": "Concluída",
-   "detalhe": "Rodou no horário (1 min)"
+   "detalhe": "Rodou em 7 s"
+  },
+  {
+   "id": "s15",
+   "quando": "27/12 19:03",
+   "rotina": "@laaivitoria — publicar Reel (19h)",
+   "status": "Conferir",
+   "detalhe": "Sem registro de execução no horário"
   }
  ],
  "laila_mes": [
@@ -426,14 +447,14 @@
   {
    "mes": "2026-11",
    "posts": 20,
-   "media_views": 164,
+   "media_views": 166,
    "maior": 452
   },
   {
    "mes": "2026-12",
-   "posts": 2,
-   "media_views": 160,
-   "maior": 173
+   "posts": 5,
+   "media_views": 376,
+   "maior": 457
   }
  ],
  "bruno_tiktok": [
@@ -608,11 +629,6 @@
  ],
  "agenda": [
   {
-   "inicio": "2026-12-27T12:00",
-   "evento": "Bruno Luah | Cícero (domingo)",
-   "local": ""
-  },
-  {
    "inicio": "2026-12-29T16:00",
    "evento": "Bruno Luah | PDS mar",
    "local": ""
@@ -750,6 +766,21 @@
   {
    "inicio": "2027-01-24T12:00",
    "evento": "Bruno Luah | Cícero (domingo)",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-26T16:00",
+   "evento": "Bruno Luah | PDS mar",
+   "local": ""
+  },
+  {
+   "inicio": "2027-01-26T19:45",
+   "evento": "Bruno Luah | Lobby sol premium",
+   "local": "Mata de São João"
+  },
+  {
+   "inicio": "2027-01-27T19:00",
+   "evento": "Bruno Luah | Lobby ibero Bahia",
    "local": ""
   }
  ]
