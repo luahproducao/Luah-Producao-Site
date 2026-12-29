@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T18:20:00-03:00",
+ "atualizado": "2026-12-28T23:50:00-03:00",
  "pendencias": [
   {
    "id": "p1",
@@ -264,8 +264,8 @@
    "id": "m2",
    "perfil": "@lailaluah",
    "rede": "Instagram",
-   "seguidores": 248,
-   "medido_em": "2026-12-19",
+   "seguidores": 250,
+   "medido_em": "2026-12-28",
    "meta": 1000,
    "prazo": "2026-11-22"
   },
@@ -282,8 +282,8 @@
    "id": "m4",
    "perfil": "@laaivitoria",
    "rede": "Instagram",
-   "seguidores": 4458,
-   "medido_em": "2026-12-07",
+   "seguidores": 4564,
+   "medido_em": "2026-12-28",
    "meta": null,
    "prazo": null
   }
@@ -291,108 +291,108 @@
  "saude": [
   {
    "id": "s1",
-   "quando": "28/12 17:53",
+   "quando": "28/12 22:53",
    "rotina": "Retomar rotinas paradas por limite de uso",
    "status": "Concluída",
    "detalhe": "Checagem de hora em hora; nenhuma falha por limite nas últimas 24 h"
   },
   {
    "id": "s2",
+   "quando": "28/12 19:03",
+   "rotina": "@laaivitoria — publicar Reel (19h)",
+   "status": "Concluída",
+   "detalhe": "Rodou às 19:03 (2 min 41 s)"
+  },
+  {
+   "id": "s3",
+   "quando": "28/12 18:17",
+   "rotina": "Revisão semanal de conteúdo — 3 contas",
+   "status": "Concluída",
+   "detalhe": "Rodou às 18:19 (6 min)"
+  },
+  {
+   "id": "s4",
    "quando": "28/12 16:41",
    "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
    "status": "Conferir",
    "detalhe": "Rodou atrasada às 18:06 e terminou em 43 s (rápido demais)"
   },
   {
-   "id": "s3",
+   "id": "s5",
    "quando": "28/12 16:23",
    "rotina": "@odaara2 — agendar no TikTok os posts de amanhã",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário (computador provavelmente indisponível); começou atrasada às 18:06, em andamento"
-  },
-  {
-   "id": "s4",
-   "quando": "28/12 16:23",
-   "rotina": "Marca pessoal Laila — revisão semanal",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário; começou atrasada às 18:06, em andamento"
-  },
-  {
-   "id": "s5",
-   "quando": "28/12 14:41",
-   "rotina": "Bruno Luah — 15 vídeos/dia (amanhã)",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
+   "status": "Concluída",
+   "detalhe": "Rodou atrasada às 18:06 (5 min)"
   },
   {
    "id": "s6",
-   "quando": "28/12 13:13",
-   "rotina": "@lailaluah — produzir conteúdos para a FILA",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
+   "quando": "28/12 16:23",
+   "rotina": "Marca pessoal Laila — revisão semanal",
+   "status": "Concluída",
+   "detalhe": "Rodou atrasada às 18:06 (10 min)"
   },
   {
    "id": "s7",
-   "quando": "28/12 12:03",
-   "rotina": "@laaivitoria — publicar Reel (12h)",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
+   "quando": "28/12 14:41",
+   "rotina": "Bruno Luah — 15 vídeos/dia (amanhã)",
+   "status": "Conferir",
+   "detalhe": "Rodou atrasada às 18:07 e terminou em 1 min (rápido demais)"
   },
   {
    "id": "s8",
-   "quando": "28/12 11:41",
-   "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário"
+   "quando": "28/12 13:13",
+   "rotina": "@lailaluah — produzir conteúdos para a FILA",
+   "status": "Concluída",
+   "detalhe": "Rodou atrasada às 18:07 (3 min)"
   },
   {
    "id": "s9",
-   "quando": "28/12 09:13",
-   "rotina": "Pessoal — produzir @odaara2 e @laaivitoria",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário; começou atrasada às 18:07, em andamento"
+   "quando": "28/12 12:03",
+   "rotina": "@laaivitoria — publicar Reel (12h)",
+   "status": "Conferir",
+   "detalhe": "Sem execução às 12:03; rodou atrasada às 18:07, resultado não visível"
   },
   {
    "id": "s10",
+   "quando": "28/12 11:41",
+   "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário (computador provavelmente indisponível)"
+  },
+  {
+   "id": "s11",
+   "quando": "28/12 09:13",
+   "rotina": "Pessoal — produzir @odaara2 e @laaivitoria",
+   "status": "Conferir",
+   "detalhe": "Rodou atrasada às 18:07 e terminou em 1,5 min (rápido demais)"
+  },
+  {
+   "id": "s12",
    "quando": "28/12 07:43",
    "rotina": "Tendências diárias Bruno Luah",
    "status": "Concluída",
    "detalhe": "Rodou às 07:44 (só sugere)"
   },
   {
-   "id": "s11",
+   "id": "s13",
    "quando": "28/12 07:37",
    "rotina": "Pendências e leads diários",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário; começou atrasada às 18:07"
-  },
-  {
-   "id": "s12",
-   "quando": "28/12 06:41",
-   "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
-   "status": "Não rodou",
-   "detalhe": "Sem execução no horário"
-  },
-  {
-   "id": "s13",
-   "quando": "27/12 23:37",
-   "rotina": "Central da Luah — atualizar",
-   "status": "Conferir",
-   "detalhe": "Não rodou no horário; rodou às 18:07 de 28/12 (esta atualização). Instagram deslogado no Chrome e Metricool sem acesso"
+   "status": "Concluída",
+   "detalhe": "Rodou atrasada às 18:07 (1 min)"
   },
   {
    "id": "s14",
-   "quando": "27/12 21:31",
-   "rotina": "Conferir central da Luah (conferência única)",
-   "status": "Concluída",
-   "detalhe": "Rodou em 7 s"
+   "quando": "28/12 06:41",
+   "rotina": "@lailaluah — agendar 15 posts/dia pela FILA",
+   "status": "Não rodou",
+   "detalhe": "Sem execução no horário (computador provavelmente indisponível)"
   },
   {
    "id": "s15",
-   "quando": "27/12 19:03",
-   "rotina": "@laaivitoria — publicar Reel (19h)",
-   "status": "Conferir",
-   "detalhe": "Sem registro de execução no horário"
+   "quando": "27/12 23:37",
+   "rotina": "Central da Luah — atualizar",
+   "status": "Concluída",
+   "detalhe": "Não rodou no horário; rodou às 18:07 de 28/12"
   }
  ],
  "laila_mes": [
@@ -459,172 +459,116 @@
  ],
  "bruno_tiktok": [
   {
-   "dia": "2026-10-29",
-   "videos": 3,
-   "views": 1167,
-   "curtidas": 73,
-   "seguidores": 1864
-  },
-  {
-   "dia": "2026-10-30",
-   "videos": 7,
-   "views": 1414,
-   "curtidas": 59,
-   "seguidores": null
-  },
-  {
-   "dia": "2026-10-31",
+   "dia": "2026-12-01",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1865
+   "seguidores": 1948
   },
   {
-   "dia": "2026-11-01",
+   "dia": "2026-12-02",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1865
+   "seguidores": 1948
   },
   {
-   "dia": "2026-11-02",
-   "videos": 6,
-   "views": 1244,
-   "curtidas": 59,
-   "seguidores": 1865
-  },
-  {
-   "dia": "2026-11-03",
-   "videos": 2,
-   "views": 426,
-   "curtidas": 17,
-   "seguidores": 1866
-  },
-  {
-   "dia": "2026-11-04",
-   "videos": 4,
-   "views": 860,
-   "curtidas": 34,
-   "seguidores": 1868
-  },
-  {
-   "dia": "2026-11-05",
-   "videos": 5,
-   "views": 1027,
-   "curtidas": 29,
-   "seguidores": 1868
-  },
-  {
-   "dia": "2026-11-06",
-   "videos": 5,
-   "views": 898,
-   "curtidas": 28,
-   "seguidores": 1868
-  },
-  {
-   "dia": "2026-11-07",
-   "videos": 5,
-   "views": 983,
-   "curtidas": 21,
-   "seguidores": 1868
-  },
-  {
-   "dia": "2026-11-08",
-   "videos": 5,
-   "views": 875,
-   "curtidas": 35,
-   "seguidores": 1868
-  },
-  {
-   "dia": "2026-11-09",
-   "videos": 5,
-   "views": 948,
-   "curtidas": 24,
-   "seguidores": 1867
-  },
-  {
-   "dia": "2026-11-10",
-   "videos": 5,
-   "views": 1039,
-   "curtidas": 24,
-   "seguidores": 1868
-  },
-  {
-   "dia": "2026-11-11",
-   "videos": 6,
-   "views": 1165,
-   "curtidas": 41,
-   "seguidores": 1864
-  },
-  {
-   "dia": "2026-11-12",
+   "dia": "2026-12-04",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1864
+   "seguidores": 1947
   },
   {
-   "dia": "2026-11-14",
+   "dia": "2026-12-05",
+   "videos": null,
+   "views": null,
+   "curtidas": null,
+   "seguidores": 1947
+  },
+  {
+   "dia": "2026-12-07",
+   "videos": null,
+   "views": null,
+   "curtidas": null,
+   "seguidores": 1947
+  },
+  {
+   "dia": "2026-12-08",
    "videos": 1,
-   "views": 486,
-   "curtidas": 24,
-   "seguidores": null
+   "views": 381,
+   "curtidas": 33,
+   "seguidores": 1947
   },
   {
-   "dia": "2026-11-15",
+   "dia": "2026-12-10",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1864
+   "seguidores": 1947
   },
   {
-   "dia": "2026-11-16",
-   "videos": 3,
-   "views": 617,
-   "curtidas": 27,
-   "seguidores": 1864
-  },
-  {
-   "dia": "2026-11-17",
-   "videos": 3,
-   "views": 651,
-   "curtidas": 44,
-   "seguidores": 1866
-  },
-  {
-   "dia": "2026-11-19",
+   "dia": "2026-12-11",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1870
+   "seguidores": 1947
   },
   {
-   "dia": "2026-11-20",
+   "dia": "2026-12-13",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1903
+   "seguidores": 1947
   },
   {
-   "dia": "2026-11-21",
+   "dia": "2026-12-15",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1911
+   "seguidores": 1948
   },
   {
-   "dia": "2026-11-22",
+   "dia": "2026-12-17",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1910
+   "seguidores": 1948
   },
   {
-   "dia": "2026-11-23",
+   "dia": "2026-12-19",
    "videos": null,
    "views": null,
    "curtidas": null,
-   "seguidores": 1909
+   "seguidores": 1947
+  },
+  {
+   "dia": "2026-12-20",
+   "videos": null,
+   "views": null,
+   "curtidas": null,
+   "seguidores": 1947
+  },
+  {
+   "dia": "2026-12-23",
+   "videos": null,
+   "views": null,
+   "curtidas": null,
+   "seguidores": 1947
+  },
+  {
+   "dia": "2026-12-25",
+   "videos": null,
+   "views": null,
+   "curtidas": null,
+   "seguidores": 1947
+  },
+  {
+   "dia": "2026-12-27",
+   "videos": null,
+   "views": null,
+   "curtidas": null,
+   "seguidores": 1948
   }
  ],
  "agenda": [
